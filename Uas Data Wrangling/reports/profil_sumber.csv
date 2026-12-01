@@ -1,0 +1,62 @@
+sumber,nama_sumber,kolom,tipe,n_missing,pct_missing,n_unik,mean,std,min,median,max
+R1,R1 penyakit menular,id,int64,0,0.0,114,209.5,32.9438,153.0,209.5,266.0
+R1,R1 penyakit menular,id_index,int64,0,0.0,456,836709.5,131813.0626,609153.0,836709.5,1064266.0
+R1,R1 penyakit menular,kode_provinsi,int64,0,0.0,1,35.0,0.0,35.0,35.0,35.0
+R1,R1 penyakit menular,nama_provinsi,str,0,0.0,1,,,,,
+R1,R1 penyakit menular,kode_kabupaten_kota,int64,0,0.0,38,3529.2105,26.594,3501.0,3519.5,3579.0
+R1,R1 penyakit menular,nama_kabupaten_kota,str,0,0.0,38,,,,,
+R1,R1 penyakit menular,periode_update,int64,0,0.0,3,2023.0,0.8174,2022.0,2023.0,2024.0
+R1,R1 penyakit menular,kategori,str,0,0.0,4,,,,,
+R1,R1 penyakit menular,jumlah,float64,1,0.22,314,748.9319,4042.0377,0.0,155.0,77739.0
+R1,R1 penyakit menular,satuan,str,0,0.0,1,,,,,
+R1,R1 penyakit menular,tahun,int64,0,0.0,3,2023.0,0.8174,2022.0,2023.0,2024.0
+R4,R4 SIPSN KLHK,tahun,int64,0,0.0,3,2023.0278,0.8255,2022.0,2023.0,2024.0
+R4,R4 SIPSN KLHK,periode,int64,0,0.0,1,2.0,0.0,2.0,2.0,2.0
+R4,R4 SIPSN KLHK,nama_provinsi,str,0,0.0,1,,,,,
+R4,R4 SIPSN KLHK,nama_kabkota,str,0,0.0,38,,,,,
+R4,R4 SIPSN KLHK,jml_timbulan_harian,float64,0,0.0,103,455.5857,325.9387,66.905,393.2517,1810.8132
+R4,R4 SIPSN KLHK,jml_timbulan_tahun,float64,0,0.0,103,166288.769,118967.6396,24420.325,143536.8804,660946.818
+R4,R4 SIPSN KLHK,jml_pengurangan_tahun,float64,0,0.0,97,9318.957,20974.9521,0.0,1633.5801,179537.4649
+R4,R4 SIPSN KLHK,persen_pengurangan,float64,0,0.0,80,6.8018,14.1082,0.0,0.935,125.6953
+R4,R4 SIPSN KLHK,jml_penanganan_tahun,float64,0,0.0,108,70215.1135,107896.8919,1189.2795,41475.4554,650464.4061
+R4,R4 SIPSN KLHK,persen_penanganan,float64,0,0.0,107,41.1925,28.0712,1.03,30.775,98.62
+R4,R4 SIPSN KLHK,jml_kelola,float64,0,0.0,108,79534.0705,112151.1084,1189.2795,48195.2125,652201.1715
+R4,R4 SIPSN KLHK,persen_kelola,float64,0,0.0,108,47.9942,33.0399,1.03,41.9467,187.2789
+R4,R4 SIPSN KLHK,jml_daur_ulang,float64,0,0.0,71,7312.7121,18947.5874,0.0,263.4844,164000.5619
+R4,R4 SIPSN KLHK,jml_bahan_baku,float64,7,6.48,100,19163.9425,22425.227,41.14,12425.2002,113190.0445
+R4,R4 SIPSN KLHK,persen_recycling_rate,float64,0,0.0,105,16.182,14.0239,0.1165,12.85,119.148
+R4,R4 SIPSN KLHK,jml_sampah_tpa_sanitary_control,float64,0,0.0,44,24721.2369,46571.3525,0.0,0.0,238471.3376
+R4,R4 SIPSN KLHK,jml_sampah_tpa_open_dumping,float64,0,0.0,37,15079.6546,28818.0277,0.0,0.0,184400.21
+R5,R5 sanitasi layak,kode_bps,int64,0,0.0,38,3529.2105,26.9215,3501.0,3519.5,3579.0
+R5,R5 sanitasi layak,kabupaten_kota,str,0,0.0,38,,,,,
+R5,R5 sanitasi layak,jenis,str,0,0.0,2,,,,,
+R5,R5 sanitasi layak,nama_daerah,str,0,0.0,31,,,,,
+R5,R5 sanitasi layak,sanitasi_layak_2022,float64,0,0.0,36,82.1587,12.3522,51.64,83.93,96.41
+R5,R5 sanitasi layak,sanitasi_layak_2023,float64,0,0.0,37,84.5871,12.1831,50.3,87.84,98.18
+R5,R5 sanitasi layak,sanitasi_layak_2024,float64,0,0.0,38,86.2345,11.6508,50.31,88.915,98.56
+R6,R6 cuaca bulanan,kode_wilayah,str,0,0.0,38,,,,,
+R6,R6 cuaca bulanan,tahun,int64,0,0.0,4,2022.8462,0.9487,2021.0,2023.0,2024.0
+R6,R6 cuaca bulanan,bulan,int64,0,0.0,12,6.8462,3.5352,1.0,7.0,12.0
+R6,R6 cuaca bulanan,hujan_mm,float64,0,0.0,1227,192.5194,166.0611,0.0,165.8,1461.1
+R6,R6 cuaca bulanan,hari_hujan,int64,0,0.0,32,18.554,9.8574,0.0,22.0,31.0
+R6,R6 cuaca bulanan,hujan_maks_harian,float64,0,0.0,564,26.4484,18.44,0.0,25.7,143.1
+R6,R6 cuaca bulanan,suhu_mean,float64,0,0.0,1469,26.5698,1.5868,20.1336,26.6138,30.5437
+R6,R6 cuaca bulanan,rh_mean,float64,0,0.0,1445,79.3217,8.3926,53.2352,82.6875,92.3911
+R2,R2 BPS penyakit 2022,ir_dbd_per100rb (mentah),object,5,11.36,31,42.026,26.237,7.0,34.0,121.0
+R2,R2 BPS penyakit 2023,ir_dbd_per100rb (mentah),str,10,20.41,27,28.564,20.401,2.0,22.0,95.0
+R2,R2 BPS penyakit 2024,ir_dbd_per100rb (mentah),str,13,25.0,37,90.333,63.286,8.0,82.0,290.0
+R3,R3 penduduk 2022,populasi_ribu,object (teks mentah),7,15.22,39,2110.251,6450.366,134.4,1105.3,41150.0
+R3,R3 penduduk 2022,laju,object (teks mentah),7,15.22,35,0.724,0.258,0.16,0.7,1.41
+R3,R3 penduduk 2022,distribusi,object (teks mentah),7,15.22,38,5.128,15.675,0.33,2.69,100.0
+R3,R3 penduduk 2022,kepadatan,object (teks mentah),7,15.22,39,2039.974,2324.33,414.0,867.0,8595.0
+R3,R3 penduduk 2022,rasio,object (teks mentah),7,15.22,30,99.226,1.977,93.2,99.7,102.0
+R3,R3 penduduk 2023,populasi_ribu,object (teks mentah),10,20.41,39,2129.644,6509.717,136.1,1107.8,41527.9
+R3,R3 penduduk 2023,laju,object (teks mentah),10,20.41,35,1.251,0.987,0.12,0.85,4.04
+R3,R3 penduduk 2023,distribusi,object (teks mentah),10,20.41,37,5.128,15.676,0.33,2.67,100.0
+R3,R3 penduduk 2023,kepadatan,object (teks mentah),10,20.41,36,1910.41,2238.67,410.0,865.0,8667.0
+R3,R3 penduduk 2023,rasio,object (teks mentah),10,20.41,30,99.246,1.831,94.0,99.5,101.9
+R3,R3 penduduk 2024,populasi_ribu,object (teks mentah),11,22.45,38,2195.458,6634.716,137.4,1122.85,41814.5
+R3,R3 penduduk 2024,laju,object (teks mentah),10,20.41,34,0.782,0.276,0.11,0.75,1.43
+R3,R3 penduduk 2024,distribusi,object (teks mentah),10,20.41,37,5.128,15.676,0.33,2.66,100.0
+R3,R3 penduduk 2024,kepadatan,object (teks mentah),10,20.41,38,1926.487,2257.333,411.0,870.0,8698.0
+R3,R3 penduduk 2024,rasio,object (teks mentah),10,20.41,29,99.213,1.81,94.1,99.4,101.9

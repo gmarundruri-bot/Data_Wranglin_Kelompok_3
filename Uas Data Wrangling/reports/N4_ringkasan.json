@@ -1,0 +1,15 @@
+{
+  "model_terbaik": "SVM (RBF)",
+  "balanced_accuracy_terbaik": 0.6639,
+  "balanced_accuracy_dummy": 0.5,
+  "melampaui_dummy": true,
+  "skema_group_kfold_ada": true,
+  "dummy_ada": true,
+  "k": 2,
+  "varian_klaster": "zy",
+  "silhouette": 0.2369,
+  "ari_min": 0.8879,
+  "cramers_v_tahun": 0.0288,
+  "kruskal_p": 0.7771,
+  "catatan": "hasil negatif sah; klaster tidak membedakan IR secara signifikan bila kruskal_p >= 0,05"
+}

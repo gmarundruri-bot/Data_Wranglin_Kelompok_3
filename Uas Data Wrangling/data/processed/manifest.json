@@ -1,0 +1,143 @@
+{
+  "contract_version": "1.0.0",
+  "dataset_id": "dbd-jatim-2022-2024",
+  "snapshot_at": "2026-11-24T10:01:54+00:00",
+  "date_range": {
+    "start": "2022-01-01",
+    "end": "2024-12-31",
+    "warmup_start": "2021-10-01"
+  },
+  "counts": {
+    "interim/clean_data_dbd_jatim.csv": 114,
+    "interim/cuaca_bulanan_bersih.csv": 1482,
+    "interim/hasil_validasi_akhir.csv": 101,
+    "interim/log_keputusan_pembersihan.csv": 17,
+    "interim/parameter_skala_zscore.csv": 17,
+    "processed/01_ref_wilayah.csv": 38,
+    "processed/02_penduduk_kepadatan_2022_2024.csv": 114,
+    "processed/03_insidensi_dbd_2022_2024.csv": 114,
+    "processed/04_indeks_iklim_enso_iod_bulanan.csv": 117,
+    "processed/05_panel_cuaca_iklim_bulanan_2022_2024.csv": 1368,
+    "processed/06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv": 1368,
+    "processed/07_panel_tahunan_analitik_2022_2024.csv": 114,
+    "processed/08_log_perbaikan_data.csv": 4,
+    "processed/09_kamus_data_dan_sumber.csv": 310,
+    "processed/10_fitur_model.csv": 114,
+    "processed/11_ringkasan_korelasi.csv": 114,
+    "processed/12_hasil_klasifikasi.csv": 32,
+    "processed/13_hasil_clustering.csv": 114,
+    "processed/14_profil_klaster.csv": 4,
+    "processed/15_clean_data_final.csv": 114,
+    "processed/16_ringkasan_hasil_akhir.csv": 22,
+    "processed/17_prioritas_wilayah.csv": 38
+  },
+  "file_sha256": {
+    "interim/clean_data_dbd_jatim.csv": "4824f5452aefccd430af4cd2a67ba3dadced3373f201eb69fc9731f64aa47a43",
+    "interim/cuaca_bulanan_bersih.csv": "0e725902750c7a10040fc0e15d9bb6607de71b137b3f5c0913d40e13e4af90fd",
+    "interim/hasil_validasi_akhir.csv": "b98bc5ef83b0ce7637e64ae8cfe4a9ec1e5cb1ec7f170708007d1bafc7ed2ecb",
+    "interim/log_keputusan_pembersihan.csv": "519efea5c74807217faa3ea4d9acdd169a1ee8f880ab4c9f832ac697dd0037bb",
+    "interim/parameter_skala_zscore.csv": "fbf2fb3c5559380ca8332f6930bdcbe250e0f31fef865461b8635ca031be9a97",
+    "processed/01_ref_wilayah.csv": "c2ba060d0eff42bc9a74206584fda23777862e6e203acb8921c53c9c5b96a7b3",
+    "processed/02_penduduk_kepadatan_2022_2024.csv": "d02a00f34d67c68fb19c51636620362f648bf2cfa931f0d462313172306d401a",
+    "processed/03_insidensi_dbd_2022_2024.csv": "0655f3173c6fc8d6cf1e17d5e529108a517006fbc0e8f9b5df242b4ef54b082f",
+    "processed/04_indeks_iklim_enso_iod_bulanan.csv": "450d49068c9de130ccecd3919d55b67cc2c2343af90eb5e507db5e3800fdc310",
+    "processed/05_panel_cuaca_iklim_bulanan_2022_2024.csv": "77381ddb62d006df07c748160da7ecb977fbd9168b66749d2e4c1b28b978ceb5",
+    "processed/06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv": "eaf852b1b33730b6987813e261ceb518f341bab1302d126810f40155c29055f3",
+    "processed/07_panel_tahunan_analitik_2022_2024.csv": "0b1d4102ee1ececff2e58e2ddfb77a1755ee3c76ab0ce1cb8ed7a78dfc7cf824",
+    "processed/08_log_perbaikan_data.csv": "cb5835b6d5686f879851e2ca48ae9c7636d86211ea4ad67bc68b0b3d64f42bc7",
+    "processed/09_kamus_data_dan_sumber.csv": "5c63c96992307006ce629955a3ec1a7723426f4fd526efb99a9e9adde4fcfa55",
+    "processed/10_fitur_model.csv": "a76598158d8b04c6e111ce6ecf1121e5506555fd6f658e6c100e29f610b8b4fc",
+    "processed/11_ringkasan_korelasi.csv": "f42b6abb9f32f6002cfe8a1aac3147f31735f86ca0bc6bf714c79ddb31de7560",
+    "processed/12_hasil_klasifikasi.csv": "2cb6dc1000bb3b5abfdbcc1562c92fd5f0a302ab6648193769719c6644bc5e6e",
+    "processed/13_hasil_clustering.csv": "067f705288be7df8a9afbd8b7538fa4998cf607da6d1b15e1d80d260bb13fe08",
+    "processed/14_profil_klaster.csv": "bcd6830c3b380f189cb8e34c1e518fd41bdf9a7a3f9009b1ba9cf4bf6ea7f8ca",
+    "processed/15_clean_data_final.csv": "ac232a3decf13742e0f1f2bac5c64ba3b4dd51e98bc8f426ecd1f65fd4b02c2a",
+    "processed/16_ringkasan_hasil_akhir.csv": "56cf4d62d839f544c5e4518e6d7eb96d543fd67a479070785eaacd8d90e87d8a",
+    "processed/17_prioritas_wilayah.csv": "34aa740949a39fcc8dd1e8cead7db95aa5bb36ec66a1a824ad0cda0cd630bb61"
+  },
+  "sumber": [
+    {
+      "kode": "R1",
+      "nama": "Jumlah penyakit menular 2022-2024",
+      "format": "xlsx",
+      "n_berkas": 3,
+      "instansi": null,
+      "tanggal_unduh": null
+    },
+    {
+      "kode": "R2",
+      "nama": "BPS Jatim kasus penyakit (IR DBD)",
+      "format": "xls/xlsx",
+      "n_berkas": 3,
+      "instansi": "BPS Provinsi Jawa Timur",
+      "tanggal_unduh": null
+    },
+    {
+      "kode": "R3",
+      "nama": "BPS Jatim penduduk 2022-2024",
+      "format": "xlsx",
+      "n_berkas": 3,
+      "instansi": "BPS Provinsi Jawa Timur",
+      "tanggal_unduh": null
+    },
+    {
+      "kode": "R4",
+      "nama": "KLHK SIPSN capaian pengelolaan sampah",
+      "format": "xlsx",
+      "n_berkas": 3,
+      "instansi": "KLHK (SIPSN)",
+      "tanggal_unduh": null
+    },
+    {
+      "kode": "R5",
+      "nama": "BPS Jatim Tabel 20 sanitasi layak",
+      "format": "csv",
+      "n_berkas": 1,
+      "instansi": "BPS Provinsi Jawa Timur",
+      "tanggal_unduh": null
+    },
+    {
+      "kode": "R6",
+      "nama": "Cuaca bulanan per wilayah",
+      "format": "csv",
+      "n_berkas": 1,
+      "instansi": null,
+      "tanggal_unduh": null
+    },
+    {
+      "kode": "R7",
+      "nama": "NOAA CPC Nino 3.4 / ONI / DMI",
+      "format": "teks",
+      "n_berkas": 0,
+      "instansi": "NOAA CPC",
+      "tanggal_unduh": null
+    }
+  ],
+  "generator": {
+    "notebook": [
+      "Tahap1-5_DBD_Jatim.ipynb"
+    ],
+    "versi": "1.0.0",
+    "git_sha": null,
+    "skrip_validasi": "scripts/validasi_dan_paket.py"
+  },
+  "parameter": {
+    "seed": 42,
+    "contamination": 0.05,
+    "n_splits": 5,
+    "ambang_kelas": "median IR per tahun",
+    "k_klaster": 2,
+    "ambang_vif": 5.0,
+    "aturan_prioritas": "prioritas_tinggi bila jumlah_tahun_ir_tinggi >= 2; pantau bila = 1; rendah bila = 0",
+    "aturan_tren": "selisih peringkat IR 2022->2024 >= 5 posisi"
+  },
+  "lapisan": {
+    "panel_tahunan": "ready",
+    "panel_bulanan_cuaca": "ready",
+    "clean_data_final": "ready",
+    "ringkasan_hasil_akhir": "ready",
+    "prioritas_wilayah": "ready",
+    "dbd_bulanan": "awaiting_input",
+    "raw_noaa": "awaiting_input"
+  }
+}

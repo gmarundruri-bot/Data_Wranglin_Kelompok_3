@@ -1,0 +1,5 @@
+file_sumber,lokasi,kolom,nilai_asli,nilai_perbaikan,alasan
+penduduk 2022,baris 37,nama wilayah,Kota Madinah,Kota Madiun,salah ketik; urutan baris & kepadatan cocok dengan Kota Madiun
+penduduk 2023,baris 37,nama wilayah,Kota Madinah,Kota Madiun,salah ketik; urutan baris & kepadatan cocok dengan Kota Madiun
+penduduk 2024,baris 37,nama wilayah,Kota Madinah,Kota Madiun,salah ketik; urutan baris & kepadatan cocok dengan Kota Madiun
+penduduk 2024,baris 37,populasi_ribu Kota Madiun,Tahun 2018,201.8,"nilai rusak; dipulihkan dari BPS Kab. Blitar 'Population by Regency/Municipality 2024' (Madiun Municipality 201,8); cocok dgn kepadatan 5585 x 36,13 km2"

@@ -1,0 +1,311 @@
+file,kolom,deskripsi,satuan,sumber,catatan
+01_ref_wilayah.csv,kode_bps,Kode BPS kabupaten/kota (35xx),-,BPS,kunci gabung utama
+01_ref_wilayah.csv,nama_wilayah,Nama wilayah menurut master sanitasi,-,R5,termasuk salah ketik sumber yang sudah dipetakan
+01_ref_wilayah.csv,nama_bersih,Nama wilayah tanpa awalan Kab./Kota,-,R5,
+01_ref_wilayah.csv,jenis,Jenis wilayah,Kabupaten/Kota,R5,kontrol stratifikasi
+01_ref_wilayah.csv,kode_cuaca,Kode wilayah pada cuaca_bulanan.csv,-,R6,KAB_/KOTA_
+02_penduduk_kepadatan_2022_2024.csv,kode_bps,Kode BPS kabupaten/kota (35xx),-,BPS,kunci gabung utama
+02_penduduk_kepadatan_2022_2024.csv,tahun,Tahun pengamatan,tahun,-,2022-2024
+02_penduduk_kepadatan_2022_2024.csv,populasi_ribu,Jumlah penduduk,ribu jiwa,R3,desimal koma/titik sudah dikonversi
+02_penduduk_kepadatan_2022_2024.csv,laju_pertumbuhan_persen,Laju pertumbuhan penduduk,%,R3,seri 2022 beda dari 2023-24
+02_penduduk_kepadatan_2022_2024.csv,distribusi_persen,Persentase penduduk terhadap Jawa Timur,%,R3,
+02_penduduk_kepadatan_2022_2024.csv,kepadatan_km2,Kepadatan penduduk,jiwa/km2,R3,kontrol urbanisasi
+02_penduduk_kepadatan_2022_2024.csv,rasio_jenis_kelamin,Rasio laki-laki per 100 perempuan,-,R3,
+02_penduduk_kepadatan_2022_2024.csv,seri_proyeksi,Seri proyeksi penduduk,-,R3,interim_2022 / proyeksi_SP2020
+03_insidensi_dbd_2022_2024.csv,kode_bps,Kode BPS kabupaten/kota (35xx),-,BPS,kunci gabung utama
+03_insidensi_dbd_2022_2024.csv,nama_wilayah,Nama wilayah menurut master sanitasi,-,R5,termasuk salah ketik sumber yang sudah dipetakan
+03_insidensi_dbd_2022_2024.csv,jenis,Jenis wilayah,Kabupaten/Kota,R5,kontrol stratifikasi
+03_insidensi_dbd_2022_2024.csv,tahun,Tahun pengamatan,tahun,-,2022-2024
+03_insidensi_dbd_2022_2024.csv,dbd_kasus,Jumlah kasus DBD,kasus,R1,target sekunder
+03_insidensi_dbd_2022_2024.csv,populasi_ribu,Jumlah penduduk,ribu jiwa,R3,desimal koma/titik sudah dikonversi
+03_insidensi_dbd_2022_2024.csv,kepadatan_km2,Kepadatan penduduk,jiwa/km2,R3,kontrol urbanisasi
+03_insidensi_dbd_2022_2024.csv,ir_dbd_bps_per100rb,Angka kesakitan DBD BPS,per 100.000,R2,pembanding
+03_insidensi_dbd_2022_2024.csv,ir_dbd_hitung_per100rb,Insidensi DBD hasil hitung,per 100.000,turunan,target utama
+03_insidensi_dbd_2022_2024.csv,selisih_ir_hitung_vs_bps,Selisih IR hitung - IR BPS,per 100.000,turunan,
+03_insidensi_dbd_2022_2024.csv,log_ir_dbd_hitung,log1p IR hitung,-,turunan,target model linear
+04_indeks_iklim_enso_iod_bulanan.csv,periode,Tanggal awal bulan,YYYY-MM-DD,R6,hari selalu 01
+04_indeks_iklim_enso_iod_bulanan.csv,tahun,Tahun pengamatan,tahun,-,2022-2024
+04_indeks_iklim_enso_iod_bulanan.csv,bulan,Bulan,1-12,-,
+04_indeks_iklim_enso_iod_bulanan.csv,nino34_anom,Anomali Nino 3.4 bulanan,derajat C,R7,raw NOAA tidak tersedia
+04_indeks_iklim_enso_iod_bulanan.csv,oni_3bln,Oceanic Nino Index 3 bulan,derajat C,R7,boleh kosong
+04_indeks_iklim_enso_iod_bulanan.csv,dmi,Dipole Mode Index bulanan,derajat C,R7,1 nilai kosong
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,kode_bps,Kode BPS kabupaten/kota (35xx),-,BPS,kunci gabung utama
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,nama_wilayah,Nama wilayah menurut master sanitasi,-,R5,termasuk salah ketik sumber yang sudah dipetakan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,periode,Tanggal awal bulan,YYYY-MM-DD,R6,hari selalu 01
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,tahun,Tahun pengamatan,tahun,-,2022-2024
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,bulan,Bulan,1-12,-,
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,hujan_mm,Curah hujan bulanan,mm,R6,
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,hari_hujan,Jumlah hari hujan setahun,hari,R6,
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,hujan_maks_harian,Curah hujan harian maksimum,mm/hari,R6,satu-satunya fitur tanpa efek tahun
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,suhu_mean,Rata-rata suhu,derajat C,R6,
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,rh_mean,Rata-rata kelembapan relatif,%,R6,redundan dengan hari_hujan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,hujan_mm_lag1,hujan_mm bulan ke-1 sebelumnya,mm,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,hujan_mm_lag2,hujan_mm bulan ke-2 sebelumnya,mm,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,hujan_mm_lag3,hujan_mm bulan ke-3 sebelumnya,mm,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,hari_hujan_lag1,hari_hujan bulan ke-1 sebelumnya,hari,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,hari_hujan_lag2,hari_hujan bulan ke-2 sebelumnya,hari,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,hari_hujan_lag3,hari_hujan bulan ke-3 sebelumnya,hari,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,suhu_mean_lag1,suhu_mean bulan ke-1 sebelumnya,derajat C,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,suhu_mean_lag2,suhu_mean bulan ke-2 sebelumnya,derajat C,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,suhu_mean_lag3,suhu_mean bulan ke-3 sebelumnya,derajat C,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,rh_mean_lag1,rh_mean bulan ke-1 sebelumnya,%,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,rh_mean_lag2,rh_mean bulan ke-2 sebelumnya,%,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,rh_mean_lag3,rh_mean bulan ke-3 sebelumnya,%,R6,lag bulanan
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,nino34_anom,Anomali Nino 3.4 bulanan,derajat C,R7,raw NOAA tidak tersedia
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,dmi,Dipole Mode Index bulanan,derajat C,R7,1 nilai kosong
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,nino34_anom_lag1,Kolom nino34_anom_lag1 pada 05_panel_cuaca_iklim_bulanan_2022_2024.csv,-,-,
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,nino34_anom_lag2,Kolom nino34_anom_lag2 pada 05_panel_cuaca_iklim_bulanan_2022_2024.csv,-,-,
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,nino34_anom_lag3,Kolom nino34_anom_lag3 pada 05_panel_cuaca_iklim_bulanan_2022_2024.csv,-,-,
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,dmi_lag1,Kolom dmi_lag1 pada 05_panel_cuaca_iklim_bulanan_2022_2024.csv,-,-,
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,dmi_lag2,Kolom dmi_lag2 pada 05_panel_cuaca_iklim_bulanan_2022_2024.csv,-,-,
+05_panel_cuaca_iklim_bulanan_2022_2024.csv,dmi_lag3,Kolom dmi_lag3 pada 05_panel_cuaca_iklim_bulanan_2022_2024.csv,-,-,
+06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv,kode_bps,Kode BPS kabupaten/kota (35xx),-,BPS,kunci gabung utama
+06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv,nama_wilayah,Nama wilayah menurut master sanitasi,-,R5,termasuk salah ketik sumber yang sudah dipetakan
+06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv,tahun,Tahun pengamatan,tahun,-,2022-2024
+06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv,bulan,Bulan,1-12,-,
+06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv,dbd_kasus_tahunan_bps_cek,Kasus DBD tahunan untuk pengecekan isian bulanan,kasus,R1,
+06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv,dbd_kasus_bulanan,Kasus DBD bulanan,kasus,Dinkes,awaiting_input
+06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv,dbd_meninggal_bulanan,Kematian DBD bulanan,kasus,Dinkes,awaiting_input
+06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv,abj_persen,Angka Bebas Jentik,%,Dinkes,awaiting_input
+06_TEMPLATE_dbd_bulanan_isi_dari_dinkes.csv,catatan_sumber,Catatan asal data bulanan,teks,Dinkes,awaiting_input
+07_panel_tahunan_analitik_2022_2024.csv,kode_bps,Kode BPS kabupaten/kota (35xx),-,BPS,kunci gabung utama
+07_panel_tahunan_analitik_2022_2024.csv,nama_wilayah,Nama wilayah menurut master sanitasi,-,R5,termasuk salah ketik sumber yang sudah dipetakan
+07_panel_tahunan_analitik_2022_2024.csv,jenis,Jenis wilayah,Kabupaten/Kota,R5,kontrol stratifikasi
+07_panel_tahunan_analitik_2022_2024.csv,tahun,Tahun pengamatan,tahun,-,2022-2024
+07_panel_tahunan_analitik_2022_2024.csv,dbd_kasus,Jumlah kasus DBD,kasus,R1,target sekunder
+07_panel_tahunan_analitik_2022_2024.csv,dbd_log,log1p jumlah kasus,-,turunan,
+07_panel_tahunan_analitik_2022_2024.csv,hujan_total,Total curah hujan setahun,mm,R6,redundan dengan bulan_hujan_lebat
+07_panel_tahunan_analitik_2022_2024.csv,hari_hujan,Jumlah hari hujan setahun,hari,R6,
+07_panel_tahunan_analitik_2022_2024.csv,hujan_maks_harian,Curah hujan harian maksimum,mm/hari,R6,satu-satunya fitur tanpa efek tahun
+07_panel_tahunan_analitik_2022_2024.csv,suhu_mean,Rata-rata suhu,derajat C,R6,
+07_panel_tahunan_analitik_2022_2024.csv,rh_mean,Rata-rata kelembapan relatif,%,R6,redundan dengan hari_hujan
+07_panel_tahunan_analitik_2022_2024.csv,bulan_hujan_lebat,Jumlah bulan dengan hujan > 300 mm,bulan,R6,definisi terverifikasi
+07_panel_tahunan_analitik_2022_2024.csv,hujan_okt_des,Curah hujan Okt-Des tahun berjalan,mm,R6,
+07_panel_tahunan_analitik_2022_2024.csv,hujan_jan_apr,Curah hujan Jan-Apr,mm,R6,
+07_panel_tahunan_analitik_2022_2024.csv,hujan_okt_des_tahun_lalu,Curah hujan Okt-Des tahun sebelumnya,mm,R6,fitur lag musiman
+07_panel_tahunan_analitik_2022_2024.csv,sanitasi_layak,Persentase sanitasi layak,%,R5,
+07_panel_tahunan_analitik_2022_2024.csv,timbulan_harian_ton,Timbulan sampah harian,ton/hari,R4,proksi ukuran wilayah
+07_panel_tahunan_analitik_2022_2024.csv,persen_pengurangan,Persentase pengurangan sampah,%,R4,
+07_panel_tahunan_analitik_2022_2024.csv,persen_penanganan,Persentase penanganan sampah,%,R4,
+07_panel_tahunan_analitik_2022_2024.csv,persen_kelola,Persentase sampah terkelola,%,R4,identitas: pengurangan + penanganan
+07_panel_tahunan_analitik_2022_2024.csv,persen_recycling_rate,Persentase daur ulang,%,R4,
+07_panel_tahunan_analitik_2022_2024.csv,persen_tpa_sanitary,Sampah ke TPA sanitary,% timbulan,R4,dihitung dari volume
+07_panel_tahunan_analitik_2022_2024.csv,persen_tpa_open_dumping,Sampah ke TPA open dumping,% timbulan,R4,dihitung dari volume
+07_panel_tahunan_analitik_2022_2024.csv,flag_imputasi_sipsn,Penanda baris hasil imputasi SIPSN,0/1,turunan,tidak boleh jadi fitur
+07_panel_tahunan_analitik_2022_2024.csv,outlier_dbd_iqr,Penanda outlier IQR pada target (per tahun),0/1,turunan,
+07_panel_tahunan_analitik_2022_2024.csv,outlier_multivariat,Penanda anomali Isolation Forest,0/1,turunan,contamination 5%
+07_panel_tahunan_analitik_2022_2024.csv,populasi_ribu,Jumlah penduduk,ribu jiwa,R3,desimal koma/titik sudah dikonversi
+07_panel_tahunan_analitik_2022_2024.csv,kepadatan_km2,Kepadatan penduduk,jiwa/km2,R3,kontrol urbanisasi
+07_panel_tahunan_analitik_2022_2024.csv,ir_dbd_hitung_per100rb,Insidensi DBD hasil hitung,per 100.000,turunan,target utama
+07_panel_tahunan_analitik_2022_2024.csv,ir_dbd_bps_per100rb,Angka kesakitan DBD BPS,per 100.000,R2,pembanding
+07_panel_tahunan_analitik_2022_2024.csv,log_ir_dbd_hitung,log1p IR hitung,-,turunan,target model linear
+07_panel_tahunan_analitik_2022_2024.csv,nino34_rata2_tahun,Rata-rata anomali Nino 3.4 setahun,derajat C,R7,hanya 3 nilai; bukan prediktor
+07_panel_tahunan_analitik_2022_2024.csv,nino34_okt_des_tahun_lalu,Anomali Nino 3.4 Okt-Des tahun lalu,derajat C,R7,hanya 3 nilai
+07_panel_tahunan_analitik_2022_2024.csv,dmi_rata2_tahun,Rata-rata Dipole Mode Index setahun,derajat C,R7,hanya 3 nilai
+07_panel_tahunan_analitik_2022_2024.csv,dmi_sep_nov_tahun_lalu,DMI Sep-Nov tahun lalu,derajat C,R7,hanya 3 nilai
+08_log_perbaikan_data.csv,file_sumber,Berkas asal perbaikan,-,-,
+08_log_perbaikan_data.csv,lokasi,Lokasi sel yang diperbaiki,-,-,
+08_log_perbaikan_data.csv,kolom,Nama kolom,-,-,
+08_log_perbaikan_data.csv,nilai_asli,Nilai sebelum perbaikan,-,-,
+08_log_perbaikan_data.csv,nilai_perbaikan,Nilai setelah perbaikan,-,-,
+08_log_perbaikan_data.csv,alasan,Alasan perbaikan,-,-,
+09_kamus_data_dan_sumber.csv,file,Nama berkas tabel,-,-,
+09_kamus_data_dan_sumber.csv,kolom,Nama kolom,-,-,
+09_kamus_data_dan_sumber.csv,deskripsi,Deskripsi kolom,-,-,
+09_kamus_data_dan_sumber.csv,satuan,Satuan,-,-,
+09_kamus_data_dan_sumber.csv,sumber,Sumber data,-,-,
+09_kamus_data_dan_sumber.csv,catatan,Catatan tambahan,-,-,
+10_fitur_model.csv,kode_bps,Kode BPS kabupaten/kota (35xx),-,BPS,kunci gabung utama
+10_fitur_model.csv,tahun,Tahun pengamatan,tahun,-,2022-2024
+10_fitur_model.csv,jenis,Jenis wilayah,Kabupaten/Kota,R5,kontrol stratifikasi
+10_fitur_model.csv,ir_dbd_hitung_per100rb,Insidensi DBD hasil hitung,per 100.000,turunan,target utama
+10_fitur_model.csv,log_ir_dbd_hitung,log1p IR hitung,-,turunan,target model linear
+10_fitur_model.csv,kelas_ir_tinggi,Kelas biner IR tinggi,0/1,turunan T03,1 bila IR >= median tahun yang sama
+10_fitur_model.csv,kelas_ir_tertil,Tertil IR dalam tahun,rendah/sedang/tinggi,turunan T03,hanya untuk sensitivitas
+10_fitur_model.csv,kelompok_lipatan,Nomor lipatan StratifiedGroupKFold,0-4,turunan T10,satu wilayah utuh dalam satu lipatan
+10_fitur_model.csv,sanitasi_layak,Persentase sanitasi layak,%,R5,
+10_fitur_model.csv,persen_penanganan,Persentase penanganan sampah,%,R4,
+10_fitur_model.csv,persen_pengurangan,Persentase pengurangan sampah,%,R4,
+10_fitur_model.csv,persen_tpa_open_dumping,Sampah ke TPA open dumping,% timbulan,R4,dihitung dari volume
+10_fitur_model.csv,hari_hujan,Jumlah hari hujan setahun,hari,R6,
+10_fitur_model.csv,bulan_hujan_lebat,Jumlah bulan dengan hujan > 300 mm,bulan,R6,definisi terverifikasi
+10_fitur_model.csv,suhu_mean,Rata-rata suhu,derajat C,R6,
+10_fitur_model.csv,hujan_okt_des_tahun_lalu,Curah hujan Okt-Des tahun sebelumnya,mm,R6,fitur lag musiman
+10_fitur_model.csv,timbulan_kapita_kg_hari,Timbulan sampah per kapita,kg/orang/hari,turunan R4/R3,timbulan_harian_ton x 1000 / (populasi_ribu x 1000)
+10_fitur_model.csv,jenis_kota,Kolom jenis_kota pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,sanitasi_layak_zy,Kolom sanitasi_layak_zy pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,persen_penanganan_zy,Kolom persen_penanganan_zy pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,persen_pengurangan_zy,Kolom persen_pengurangan_zy pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,persen_tpa_open_dumping_zy,Kolom persen_tpa_open_dumping_zy pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,hari_hujan_zy,Kolom hari_hujan_zy pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,bulan_hujan_lebat_zy,Kolom bulan_hujan_lebat_zy pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,suhu_mean_zy,Kolom suhu_mean_zy pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,hujan_okt_des_tahun_lalu_zy,Kolom hujan_okt_des_tahun_lalu_zy pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,timbulan_kapita_kg_hari_zy,Kolom timbulan_kapita_kg_hari_zy pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,flag_imputasi_sipsn,Penanda baris hasil imputasi SIPSN,0/1,turunan,tidak boleh jadi fitur
+10_fitur_model.csv,outlier_dbd_iqr,Penanda outlier IQR pada target (per tahun),0/1,turunan,
+10_fitur_model.csv,outlier_multivariat,Penanda anomali Isolation Forest,0/1,turunan,contamination 5%
+10_fitur_model.csv,klaster_mentah,Kolom klaster_mentah pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,klaster_zy,Kolom klaster_zy pada 10_fitur_model.csv,-,-,
+10_fitur_model.csv,klaster,Label klaster K-Means,int,Tahap 4,varian fitur dicatat di T13
+11_ringkasan_korelasi.csv,fitur,Kolom fitur pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,kelompok,Kolom kelompok pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,target,Kolom target pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,strata,Kolom strata pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,rho_gabungan,Kolom rho_gabungan pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,rho_dalam_tahun,Kolom rho_dalam_tahun pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,ci_low,Kolom ci_low pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,ci_high,Kolom ci_high pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,q_fdr,Nilai q Benjamini-Hochberg,0-1,T11,dikoreksi per kelompok target x strata
+11_ringkasan_korelasi.csv,rho_parsial,Kolom rho_parsial pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,rho_2022,Kolom rho_2022 pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,rho_2023,Kolom rho_2023 pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,rho_2024,Kolom rho_2024 pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,n_tahun_valid,Kolom n_tahun_valid pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,tanda_konsisten_3_tahun,Kolom tanda_konsisten_3_tahun pada 11_ringkasan_korelasi.csv,-,-,
+11_ringkasan_korelasi.csv,bukti,Label bukti korelasi,Kuat/Sedang/Tidak terbukti,T11,"|rho|>=0,5 dan q<0,05 = Kuat"
+12_hasil_klasifikasi.csv,model,Kolom model pada 12_hasil_klasifikasi.csv,-,-,
+12_hasil_klasifikasi.csv,skema,Kolom skema pada 12_hasil_klasifikasi.csv,-,-,
+12_hasil_klasifikasi.csv,lipatan,Kolom lipatan pada 12_hasil_klasifikasi.csv,-,-,
+12_hasil_klasifikasi.csv,balanced_accuracy,Kolom balanced_accuracy pada 12_hasil_klasifikasi.csv,-,-,
+12_hasil_klasifikasi.csv,roc_auc,Kolom roc_auc pada 12_hasil_klasifikasi.csv,-,-,
+12_hasil_klasifikasi.csv,f1_makro,Kolom f1_makro pada 12_hasil_klasifikasi.csv,-,-,
+12_hasil_klasifikasi.csv,n_latih,Kolom n_latih pada 12_hasil_klasifikasi.csv,-,-,
+12_hasil_klasifikasi.csv,n_uji,Kolom n_uji pada 12_hasil_klasifikasi.csv,-,-,
+12_hasil_klasifikasi.csv,seed,Kolom seed pada 12_hasil_klasifikasi.csv,-,-,
+12_hasil_klasifikasi.csv,parameter,Kolom parameter pada 12_hasil_klasifikasi.csv,-,-,
+13_hasil_clustering.csv,kode_bps,Kode BPS kabupaten/kota (35xx),-,BPS,kunci gabung utama
+13_hasil_clustering.csv,tahun,Tahun pengamatan,tahun,-,2022-2024
+13_hasil_clustering.csv,algoritma,Kolom algoritma pada 13_hasil_clustering.csv,-,-,
+13_hasil_clustering.csv,k,Jumlah klaster,int,Tahap 4,dipilih dari silhouette
+13_hasil_clustering.csv,klaster,Label klaster K-Means,int,Tahap 4,varian fitur dicatat di T13
+13_hasil_clustering.csv,silhouette_baris,Kolom silhouette_baris pada 13_hasil_clustering.csv,-,-,
+13_hasil_clustering.csv,seed,Kolom seed pada 13_hasil_clustering.csv,-,-,
+13_hasil_clustering.csv,varian,Kolom varian pada 13_hasil_clustering.csv,-,-,
+14_profil_klaster.csv,algoritma,Kolom algoritma pada 14_profil_klaster.csv,-,-,
+14_profil_klaster.csv,klaster,Label klaster K-Means,int,Tahap 4,varian fitur dicatat di T13
+14_profil_klaster.csv,n,Kolom n pada 14_profil_klaster.csv,-,-,
+14_profil_klaster.csv,median_ir,Kolom median_ir pada 14_profil_klaster.csv,-,-,
+14_profil_klaster.csv,proporsi_per_tahun,Kolom proporsi_per_tahun pada 14_profil_klaster.csv,-,-,
+14_profil_klaster.csv,silhouette_klaster,Kolom silhouette_klaster pada 14_profil_klaster.csv,-,-,
+14_profil_klaster.csv,sanitasi_layak,Persentase sanitasi layak,%,R5,
+14_profil_klaster.csv,persen_penanganan,Persentase penanganan sampah,%,R4,
+14_profil_klaster.csv,persen_pengurangan,Persentase pengurangan sampah,%,R4,
+14_profil_klaster.csv,persen_tpa_open_dumping,Sampah ke TPA open dumping,% timbulan,R4,dihitung dari volume
+14_profil_klaster.csv,hari_hujan,Jumlah hari hujan setahun,hari,R6,
+14_profil_klaster.csv,bulan_hujan_lebat,Jumlah bulan dengan hujan > 300 mm,bulan,R6,definisi terverifikasi
+14_profil_klaster.csv,suhu_mean,Rata-rata suhu,derajat C,R6,
+14_profil_klaster.csv,hujan_okt_des_tahun_lalu,Curah hujan Okt-Des tahun sebelumnya,mm,R6,fitur lag musiman
+14_profil_klaster.csv,timbulan_kapita_kg_hari,Timbulan sampah per kapita,kg/orang/hari,turunan R4/R3,timbulan_harian_ton x 1000 / (populasi_ribu x 1000)
+15_clean_data_final.csv,kode_bps,Kode BPS kabupaten/kota (35xx),-,BPS,kunci gabung utama
+15_clean_data_final.csv,nama_wilayah,Nama wilayah menurut master sanitasi,-,R5,termasuk salah ketik sumber yang sudah dipetakan
+15_clean_data_final.csv,jenis,Jenis wilayah,Kabupaten/Kota,R5,kontrol stratifikasi
+15_clean_data_final.csv,tahun,Tahun pengamatan,tahun,-,2022-2024
+15_clean_data_final.csv,dbd_kasus,Jumlah kasus DBD,kasus,R1,target sekunder
+15_clean_data_final.csv,dbd_log,log1p jumlah kasus,-,turunan,
+15_clean_data_final.csv,hujan_total,Total curah hujan setahun,mm,R6,redundan dengan bulan_hujan_lebat
+15_clean_data_final.csv,hari_hujan,Jumlah hari hujan setahun,hari,R6,
+15_clean_data_final.csv,hujan_maks_harian,Curah hujan harian maksimum,mm/hari,R6,satu-satunya fitur tanpa efek tahun
+15_clean_data_final.csv,suhu_mean,Rata-rata suhu,derajat C,R6,
+15_clean_data_final.csv,rh_mean,Rata-rata kelembapan relatif,%,R6,redundan dengan hari_hujan
+15_clean_data_final.csv,bulan_hujan_lebat,Jumlah bulan dengan hujan > 300 mm,bulan,R6,definisi terverifikasi
+15_clean_data_final.csv,hujan_okt_des,Curah hujan Okt-Des tahun berjalan,mm,R6,
+15_clean_data_final.csv,hujan_jan_apr,Curah hujan Jan-Apr,mm,R6,
+15_clean_data_final.csv,hujan_okt_des_tahun_lalu,Curah hujan Okt-Des tahun sebelumnya,mm,R6,fitur lag musiman
+15_clean_data_final.csv,sanitasi_layak,Persentase sanitasi layak,%,R5,
+15_clean_data_final.csv,timbulan_harian_ton,Timbulan sampah harian,ton/hari,R4,proksi ukuran wilayah
+15_clean_data_final.csv,persen_pengurangan,Persentase pengurangan sampah,%,R4,
+15_clean_data_final.csv,persen_penanganan,Persentase penanganan sampah,%,R4,
+15_clean_data_final.csv,persen_kelola,Persentase sampah terkelola,%,R4,identitas: pengurangan + penanganan
+15_clean_data_final.csv,persen_recycling_rate,Persentase daur ulang,%,R4,
+15_clean_data_final.csv,persen_tpa_sanitary,Sampah ke TPA sanitary,% timbulan,R4,dihitung dari volume
+15_clean_data_final.csv,persen_tpa_open_dumping,Sampah ke TPA open dumping,% timbulan,R4,dihitung dari volume
+15_clean_data_final.csv,flag_imputasi_sipsn,Penanda baris hasil imputasi SIPSN,0/1,turunan,tidak boleh jadi fitur
+15_clean_data_final.csv,outlier_dbd_iqr,Penanda outlier IQR pada target (per tahun),0/1,turunan,
+15_clean_data_final.csv,outlier_multivariat,Penanda anomali Isolation Forest,0/1,turunan,contamination 5%
+15_clean_data_final.csv,populasi_ribu,Jumlah penduduk,ribu jiwa,R3,desimal koma/titik sudah dikonversi
+15_clean_data_final.csv,kepadatan_km2,Kepadatan penduduk,jiwa/km2,R3,kontrol urbanisasi
+15_clean_data_final.csv,ir_dbd_hitung_per100rb,Insidensi DBD hasil hitung,per 100.000,turunan,target utama
+15_clean_data_final.csv,ir_dbd_bps_per100rb,Angka kesakitan DBD BPS,per 100.000,R2,pembanding
+15_clean_data_final.csv,log_ir_dbd_hitung,log1p IR hitung,-,turunan,target model linear
+15_clean_data_final.csv,nino34_rata2_tahun,Rata-rata anomali Nino 3.4 setahun,derajat C,R7,hanya 3 nilai; bukan prediktor
+15_clean_data_final.csv,nino34_okt_des_tahun_lalu,Anomali Nino 3.4 Okt-Des tahun lalu,derajat C,R7,hanya 3 nilai
+15_clean_data_final.csv,dmi_rata2_tahun,Rata-rata Dipole Mode Index setahun,derajat C,R7,hanya 3 nilai
+15_clean_data_final.csv,dmi_sep_nov_tahun_lalu,DMI Sep-Nov tahun lalu,derajat C,R7,hanya 3 nilai
+15_clean_data_final.csv,timbulan_kapita_kg_hari,Timbulan sampah per kapita,kg/orang/hari,turunan R4/R3,timbulan_harian_ton x 1000 / (populasi_ribu x 1000)
+15_clean_data_final.csv,kelas_ir_tinggi,Kelas biner IR tinggi,0/1,turunan T03,1 bila IR >= median tahun yang sama
+15_clean_data_final.csv,kelas_ir_tertil,Tertil IR dalam tahun,rendah/sedang/tinggi,turunan T03,hanya untuk sensitivitas
+15_clean_data_final.csv,hujan_total_z,Kolom hujan_total_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,hari_hujan_z,Kolom hari_hujan_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,hujan_maks_harian_z,Kolom hujan_maks_harian_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,suhu_mean_z,Kolom suhu_mean_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,rh_mean_z,Kolom rh_mean_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,bulan_hujan_lebat_z,Kolom bulan_hujan_lebat_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,hujan_okt_des_z,Kolom hujan_okt_des_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,hujan_jan_apr_z,Kolom hujan_jan_apr_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,hujan_okt_des_tahun_lalu_z,Kolom hujan_okt_des_tahun_lalu_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,sanitasi_layak_z,Kolom sanitasi_layak_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,timbulan_harian_log_z,Kolom timbulan_harian_log_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,persen_pengurangan_z,Kolom persen_pengurangan_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,persen_penanganan_z,Kolom persen_penanganan_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,persen_kelola_z,Kolom persen_kelola_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,persen_recycling_rate_z,Kolom persen_recycling_rate_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,persen_tpa_sanitary_z,Kolom persen_tpa_sanitary_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,persen_tpa_open_dumping_z,Kolom persen_tpa_open_dumping_z pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,sanitasi_layak_zy,Kolom sanitasi_layak_zy pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,persen_penanganan_zy,Kolom persen_penanganan_zy pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,persen_pengurangan_zy,Kolom persen_pengurangan_zy pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,persen_tpa_open_dumping_zy,Kolom persen_tpa_open_dumping_zy pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,hari_hujan_zy,Kolom hari_hujan_zy pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,bulan_hujan_lebat_zy,Kolom bulan_hujan_lebat_zy pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,suhu_mean_zy,Kolom suhu_mean_zy pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,hujan_okt_des_tahun_lalu_zy,Kolom hujan_okt_des_tahun_lalu_zy pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,timbulan_kapita_kg_hari_zy,Kolom timbulan_kapita_kg_hari_zy pada 15_clean_data_final.csv,-,-,
+15_clean_data_final.csv,skor_anomali,Skor anomali Isolation Forest,-,turunan,
+15_clean_data_final.csv,n_outlier_univariat,Jumlah fitur tempat baris menjadi outlier IQR,buah,turunan,
+15_clean_data_final.csv,klaster_kmeans,Label klaster K-Means pada T15,int,Tahap 4,sama dengan T13
+16_ringkasan_hasil_akhir.csv,fitur,Kolom fitur pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,kelompok,Kolom kelompok pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,satuan,Satuan,-,-,
+16_ringkasan_hasil_akhir.csv,n,Kolom n pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,n_kosong_awal,Kolom n_kosong_awal pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,mean,Kolom mean pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,sd,Kolom sd pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,min,Kolom min pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,median,Kolom median pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,maks,Kolom maks pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,skewness,Kolom skewness pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,n_outlier_iqr,Kolom n_outlier_iqr pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,keputusan_seleksi,Kolom keputusan_seleksi pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,alasan_seleksi,Kolom alasan_seleksi pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,vif,Variance Inflation Factor,-,Tahap 3,ambang set akhir <= 5
+16_ringkasan_hasil_akhir.csv,rho_dalam_tahun,Kolom rho_dalam_tahun pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,ci_low,Kolom ci_low pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,ci_high,Kolom ci_high pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,q_fdr,Nilai q Benjamini-Hochberg,0-1,T11,dikoreksi per kelompok target x strata
+16_ringkasan_hasil_akhir.csv,rho_kabupaten,Kolom rho_kabupaten pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,rho_kota,Kolom rho_kota pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,bukti,Label bukti korelasi,Kuat/Sedang/Tidak terbukti,T11,"|rho|>=0,5 dan q<0,05 = Kuat"
+16_ringkasan_hasil_akhir.csv,permutation_importance,Kolom permutation_importance pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,model_terbaik,Kolom model_terbaik pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,balanced_accuracy,Kolom balanced_accuracy pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,roc_auc,Kolom roc_auc pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,delta_vs_dummy,Kolom delta_vs_dummy pada 16_ringkasan_hasil_akhir.csv,-,-,
+16_ringkasan_hasil_akhir.csv,k,Jumlah klaster,int,Tahap 4,dipilih dari silhouette
+16_ringkasan_hasil_akhir.csv,silhouette,Silhouette klaster terpilih,-,Tahap 4,
+16_ringkasan_hasil_akhir.csv,ari_min,ARI minimum antar-seed,-,Tahap 4,"ambang >= 0,8"
+17_prioritas_wilayah.csv,kode_bps,Kode BPS kabupaten/kota (35xx),-,BPS,kunci gabung utama
+17_prioritas_wilayah.csv,nama_wilayah,Nama wilayah menurut master sanitasi,-,R5,termasuk salah ketik sumber yang sudah dipetakan
+17_prioritas_wilayah.csv,jenis,Jenis wilayah,Kabupaten/Kota,R5,kontrol stratifikasi
+17_prioritas_wilayah.csv,ir_2022,Kolom ir_2022 pada 17_prioritas_wilayah.csv,-,-,
+17_prioritas_wilayah.csv,ir_2023,Kolom ir_2023 pada 17_prioritas_wilayah.csv,-,-,
+17_prioritas_wilayah.csv,ir_2024,Kolom ir_2024 pada 17_prioritas_wilayah.csv,-,-,
+17_prioritas_wilayah.csv,peringkat_ir_2022,Kolom peringkat_ir_2022 pada 17_prioritas_wilayah.csv,-,-,
+17_prioritas_wilayah.csv,peringkat_ir_2023,Kolom peringkat_ir_2023 pada 17_prioritas_wilayah.csv,-,-,
+17_prioritas_wilayah.csv,peringkat_ir_2024,Kolom peringkat_ir_2024 pada 17_prioritas_wilayah.csv,-,-,
+17_prioritas_wilayah.csv,jumlah_tahun_ir_tinggi,Jumlah tahun dengan kelas_ir_tinggi = 1,0-3,T17,
+17_prioritas_wilayah.csv,tren_2022_2024,Arah perubahan peringkat IR,naik/turun/tidak_menentu,T17,selisih peringkat >= 5 posisi
+17_prioritas_wilayah.csv,klaster_dominan,Kolom klaster_dominan pada 17_prioritas_wilayah.csv,-,-,
+17_prioritas_wilayah.csv,prob_ir_tinggi_rata2,Rata-rata probabilitas IR tinggi,0-1,T12/T17,"dari lipatan uji out-of-fold, bukan data latih"
+17_prioritas_wilayah.csv,kategori_prioritas,Kategori prioritas wilayah,prioritas_tinggi/pantau/rendah,T17,>=2 tahun IR tinggi = prioritas_tinggi
+17_prioritas_wilayah.csv,flag_imputasi_sipsn_any,Kolom flag_imputasi_sipsn_any pada 17_prioritas_wilayah.csv,-,-,

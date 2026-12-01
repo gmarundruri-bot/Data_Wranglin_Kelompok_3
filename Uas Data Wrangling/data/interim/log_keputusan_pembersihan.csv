@@ -1,0 +1,18 @@
+tahap,sumber,temuan,tindakan,alasan,n_terdampak
+Cleansing,R1 penyakit,Berkas memuat 4 jenis penyakit (456 baris),Filter kategori = DEMAM BERDARAH,Hanya DBD yang menjadi target analisis,342
+Cleansing,R1 penyakit,1 nilai jumlah kosong pada penyakit non-DBD,Baris non-DBD dibuang saat filter kategori,Nilai kosong tidak menyentuh target DBD,1
+Structuring,R5 sanitasi,Format wide (kolom per tahun),Unpivot (melt) ke wilayah-tahun,Menyamakan granularitas dengan sumber lain,38
+Cleansing,R6 cuaca bulanan,"Tahun dan bulan terpisah, tanpa kolom tanggal",Bentuk kolom periode berformat YYYY-MM-DD,Standar format tanggal dan memudahkan lag,1482
+Validating,R6 cuaca tahunan,Dugaan berkas tahunan turunan dari bulanan,Diverifikasi: selisih agregasi < 1e-6,"Aman dipakai, tetapi bukan sumber independen (kontrak §8 butir 10)",114
+Cleansing,R4 SIPSN,Gresik 2022: pengurangan sampah > total timbulan (persentase > 100%),3 persentase dijadikan NaN lalu diimputasi,Nilai mustahil secara definisi; jumlah mentah juga tidak konsisten,1
+Structuring,R4 SIPSN,Volume TPA dalam ton (bergantung ukuran wilayah),Diubah menjadi % terhadap timbulan tahunan,Skala sebanding antar wilayah,108
+Cleansing,R4 SIPSN,periode konstan; timbulan_tahun = harian x 365; jml_bahan_baku kosong 7 baris,"Kolom dibuang: periode, jml_timbulan_tahun, jml_bahan_baku",Konstan / redundan / tidak dipakai,3
+Cleansing,R4 SIPSN,6 pasangan wilayah-tahun tidak ada + Gresik 2022 tidak valid,timbulan: interpolasi/nilai terdekat; persentase: median jenis x tahun; persen_kelola = pengurangan + penanganan; flag_imputasi_sipsn,Mempertahankan 114 baris; median per tahun karena tingkat pelaporan 2022 berbeda; flag untuk uji sensitivitas,7
+Cleansing,R3 penduduk,Desimal campur koma/titik; 'Kota Madinah'; populasi Madiun 2024 = 'Tahun 2018',"Konversi numerik eksplisit; 3 nama diperbaiki; 1 nilai dipulihkan (201,8); dicatat di T08","Nilai rusak/salah ketik, bukan data; berkas mentah tidak diubah",4
+Cleansing,R2 BPS penyakit,"Format 2022 (.xls, 2 baris judul + pemisah jenis) berbeda dari 2023-24 (.xlsx)",Dua pembaca terpisah; nama kota tanpa awalan 'Kota' dipetakan lewat pelacakan baris pemisah,"Tanpa pelacakan, 'Mojokerto'/'Madiun' ambigu antara kabupaten dan kota",114
+Ingestion,R7 NOAA,Berkas mentah NOAA tidak tersedia di data/raw,T04 dibaca dari berkas olahan 04; provenance ditandai TIDAK_TERUKUR,"Tidak boleh mengarang sumber; keterbatasan dilaporkan, bukan disamarkan",117
+Integrasi,Semua,"4 sumber + R2/R3, 15 berkas","Left join berurutan pada (kode_bps, tahun) dengan validate one_to_one",Kerangka 38 x 3 menjamin tidak ada baris hilang/berlipat,114
+Outlier,DBD,Outlier di atas IQR per tahun (kasus ekstrem),DIPERTAHANKAN; flag outlier_dbd_iqr; transformasi log1p (dbd_log),Bukan salah input; wilayah berpenduduk besar/wabah nyata; menghapus berarti membuang sinyal utama,9
+Outlier,Fitur lingkungan,Outlier IQR dan anomali multivariat Isolation Forest 5%,DIPERTAHANKAN; flag n_outlier_univariat & outlier_multivariat; timbulan di-log1p,Keragaman wilayah nyata; n=114 terlalu kecil untuk membuang baris; flag memungkinkan uji sensitivitas,6
+Normalisasi,Semua fitur,"Skala antar fitur berbeda (mm hujan, %, ton)",Z-score pada 17 fitur (kolom *_z); target tidak diskalakan; parameter disimpan di I5,Clustering & model berbasis jarak sensitif skala; untuk klasifikasi scaler di-fit di dalam lipatan,17
+Structuring,Dinkes (belum ada),Kasus DBD bulanan per kab/kota tidak tersedia publik,T06 dibangun sebagai kerangka kosong (awaiting_input),Angka nol/perkiraan bukan pengganti; mengisinya = manipulasi data (kontrak §8 butir 8),1368

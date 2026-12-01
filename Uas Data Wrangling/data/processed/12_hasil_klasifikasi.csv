@@ -1,0 +1,33 @@
+model,skema,lipatan,balanced_accuracy,roc_auc,f1_makro,n_latih,n_uji,seed,parameter
+Dummy (most_frequent),group_kfold,0,0.5,0.5,0.3333,90,24,42,"{""strategy"": ""most_frequent""}"
+Dummy (most_frequent),group_kfold,1,0.5,0.5,0.3333,90,24,42,"{""strategy"": ""most_frequent""}"
+Dummy (most_frequent),group_kfold,2,0.5,0.5,0.3333,90,24,42,"{""strategy"": ""most_frequent""}"
+Dummy (most_frequent),group_kfold,3,0.5,0.5,0.3226,93,21,42,"{""strategy"": ""most_frequent""}"
+Dummy (most_frequent),group_kfold,4,0.5,0.5,0.3226,93,21,42,"{""strategy"": ""most_frequent""}"
+Logistic Regression,group_kfold,0,0.6667,0.8333,0.625,90,24,42,{}
+Logistic Regression,group_kfold,1,0.625,0.6806,0.608,90,24,42,{}
+Logistic Regression,group_kfold,2,0.5417,0.4722,0.5409,90,24,42,{}
+Logistic Regression,group_kfold,3,0.9091,0.8909,0.9045,93,21,42,{}
+Logistic Regression,group_kfold,4,0.5318,0.5091,0.5139,93,21,42,{}
+Random Forest,group_kfold,0,0.5833,0.625,0.5714,90,24,42,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 3, ""n_estimators"": 500}"
+Random Forest,group_kfold,1,0.5,0.4792,0.4375,90,24,42,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 3, ""n_estimators"": 500}"
+Random Forest,group_kfold,2,0.4167,0.4167,0.4126,90,24,42,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 3, ""n_estimators"": 500}"
+Random Forest,group_kfold,3,0.7045,0.8273,0.6971,93,21,42,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 3, ""n_estimators"": 500}"
+Random Forest,group_kfold,4,0.4773,0.5545,0.4762,93,21,42,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 3, ""n_estimators"": 500}"
+SVM (RBF),group_kfold,0,0.7083,0.6528,0.6951,90,24,42,{}
+SVM (RBF),group_kfold,1,0.5833,0.5556,0.5312,90,24,42,{}
+SVM (RBF),group_kfold,2,0.5417,0.3681,0.5344,90,24,42,{}
+SVM (RBF),group_kfold,3,0.9091,0.8727,0.9045,93,21,42,{}
+SVM (RBF),group_kfold,4,0.5773,0.5909,0.5675,93,21,42,{}
+Dummy (most_frequent),leave_year_out,2022,0.5,0.5,0.3333,76,38,42,"{""strategy"": ""most_frequent""}"
+Dummy (most_frequent),leave_year_out,2023,0.5,0.5,0.3333,76,38,42,"{""strategy"": ""most_frequent""}"
+Dummy (most_frequent),leave_year_out,2024,0.5,0.5,0.3333,76,38,42,"{""strategy"": ""most_frequent""}"
+Logistic Regression,leave_year_out,2022,0.5263,0.6427,0.4738,76,38,42,{}
+Logistic Regression,leave_year_out,2023,0.7105,0.8116,0.7054,76,38,42,{}
+Logistic Regression,leave_year_out,2024,0.6053,0.8532,0.5324,76,38,42,{}
+Random Forest,leave_year_out,2022,0.6579,0.6343,0.6519,76,38,42,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 3, ""n_estimators"": 500}"
+Random Forest,leave_year_out,2023,0.6316,0.7618,0.6222,76,38,42,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 3, ""n_estimators"": 500}"
+Random Forest,leave_year_out,2024,0.7368,0.8116,0.7339,76,38,42,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 3, ""n_estimators"": 500}"
+SVM (RBF),leave_year_out,2022,0.5263,0.6981,0.4242,76,38,42,{}
+SVM (RBF),leave_year_out,2023,0.7895,0.8061,0.7871,76,38,42,{}
+SVM (RBF),leave_year_out,2024,0.7105,0.7936,0.7004,76,38,42,{}

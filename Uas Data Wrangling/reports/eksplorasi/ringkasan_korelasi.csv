@@ -1,0 +1,18 @@
+,kelompok,rho_gabungan,rho_dalam_tahun,ci_low,ci_high,q_fdr,rho_parsial,ci_par_low,ci_par_high,rho_2022,rho_2023,rho_2024,pearson_dbd_log,kekuatan,tanda_konsisten_3_tahun,bukti
+sanitasi_layak,Sanitasi,-0.39513,-0.53858,-0.72351,-0.25812,0.0034,-0.51434,-0.70208,-0.19167,-0.39245,-0.5953,-0.62797,-0.27344,sedang,True,Kuat
+timbulan_harian_log,Sampah,0.35921,0.42127,0.10742,0.65936,0.01473,,,,0.53105,0.40484,0.32794,0.4442,sedang,True,kontrol (ukuran wilayah)
+persen_penanganan,Sampah,-0.20349,-0.34601,-0.55797,-0.0793,0.01473,-0.30332,-0.51945,-0.0479,-0.41734,-0.26437,-0.35629,-0.29485,lemah,True,Kuat
+persen_kelola,Sampah,-0.21266,-0.32863,-0.54992,-0.06228,0.02125,-0.27564,-0.50234,-0.0093,-0.39775,-0.23634,-0.35179,-0.30907,lemah,True,Kuat
+persen_tpa_sanitary,Sampah,0.03067,-0.18563,-0.40473,0.06639,0.28418,-0.16556,-0.36838,0.06227,,-0.23729,-0.21853,-0.19945,sangat lemah,True,Tidak terbukti
+hari_hujan,Cuaca,0.16626,0.15853,-0.12741,0.42122,0.56429,0.11866,-0.14591,0.37655,0.17255,0.04161,0.26143,0.1617,sangat lemah,True,Tidak terbukti
+suhu_mean,Cuaca,-0.03959,-0.15379,-0.44992,0.15375,0.56429,-0.1499,-0.41056,0.10696,-0.15758,-0.09949,-0.20429,-0.05964,sangat lemah,True,Tidak terbukti
+persen_pengurangan,Sampah,-0.1989,-0.15133,-0.41835,0.13695,0.56429,0.00421,-0.23816,0.23456,-0.07942,-0.15541,-0.21975,-0.13103,sangat lemah,True,Tidak terbukti
+bulan_hujan_lebat,Cuaca,0.13576,-0.13767,-0.35624,0.08997,0.56429,-0.18348,-0.4066,0.06981,-0.00829,-0.30671,-0.10527,0.1181,sangat lemah,True,Tidak terbukti
+persen_tpa_open_dumping,Sampah,0.0322,0.09333,-0.14717,0.31531,0.66831,0.11529,-0.12385,0.34086,,0.06143,0.173,-0.04252,sangat lemah,True,Tidak terbukti
+persen_recycling_rate,Sampah,-0.02314,-0.0885,-0.35525,0.18005,0.80564,-0.02964,-0.26704,0.21262,0.07679,-0.09075,-0.25134,-0.0077,sangat lemah,False,Tidak terbukti
+hujan_okt_des_tahun_lalu,Cuaca,-0.49006,-0.06478,-0.3145,0.19123,0.83332,-0.09814,-0.33561,0.16138,0.02145,-0.24461,0.02878,-0.47459,sangat lemah,False,Tidak terbukti
+hujan_jan_apr,Cuaca,-0.03073,-0.05712,-0.28156,0.17847,0.83332,-0.1176,-0.35312,0.13596,0.00263,-0.04848,-0.12551,-0.06304,sangat lemah,False,Tidak terbukti
+rh_mean,Cuaca,0.0959,0.05625,-0.22563,0.34424,0.83332,-0.02742,-0.25663,0.2432,0.00832,0.0174,0.14301,0.11258,sangat lemah,True,Tidak terbukti
+hujan_total,Cuaca,0.1633,-0.02951,-0.27625,0.23014,0.84843,-0.07851,-0.32212,0.17609,0.00361,-0.07606,-0.01608,0.10573,sangat lemah,False,Tidak terbukti
+hujan_maks_harian,Cuaca,0.04826,-0.02732,-0.21548,0.16778,0.84843,-0.01343,-0.21497,0.1913,-0.09543,0.05845,-0.04497,0.02479,sangat lemah,False,Tidak terbukti
+hujan_okt_des,Cuaca,0.32925,0.02305,-0.21724,0.26957,0.84843,-0.0015,-0.23236,0.24563,-0.02955,-0.01587,0.11456,0.29208,sangat lemah,False,Tidak terbukti

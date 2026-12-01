@@ -1,0 +1,6 @@
+fitur_a,fitur_b,rho
+persen_kelola,persen_penanganan,0.9551
+bulan_hujan_lebat,hujan_total,0.8788
+hujan_okt_des,hujan_total,0.8785
+rh_mean,hari_hujan,0.8467
+hujan_okt_des,bulan_hujan_lebat,0.8093

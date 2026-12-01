@@ -1,0 +1,104 @@
+pemeriksaan,status,detail
+114 baris,LULUS,114 baris
+38 wilayah per tahun,LULUS,"{2022: 38, 2023: 38, 2024: 38}"
+kode_bps sama dengan T01,LULUS,
+"kunci (kode_bps, tahun) unik",LULUS,
+tanpa nilai kosong / tak hingga,LULUS,
+kolom T07 sesuai kontrak §4.1,LULUS,"(114, 35)"
+target tidak negatif,LULUS,
+rekonsiliasi total DBD per tahun = data mentah,LULUS,"selisih maks 0; total {2022: 13340, 2023: 9401, 2024: 31907}"
+persentase 0-100,LULUS,
+rh_mean 0-100 dan hari_hujan <= 366,LULUS,
+persen TPA sanitary + open dumping <= 100,LULUS,
+tidak ada fitur konstan,LULUS,konstan: []
+tanggal cuaca berformat YYYY-MM-DD,LULUS,
+dbd_log = log1p(dbd_kasus),LULUS,
+log_ir = log1p(IR hitung),LULUS,nilai dibulatkan 4 desimal
+kolom _z bermean 0 dan std 1,LULUS,
+flag imputasi = jumlah tahap C,LULUS,"7 baris, dicatat 7"
+proporsi imputasi <= 10%,LULUS,6.1%
+persen_kelola = pengurangan + penanganan,LULUS,selisih maks 0.010
+baris imputasi bernilai unik,PERINGATAN,6 dari 7 baris imputasi bernilai sama (median kelompok yang sama)
+T02: 114 baris & kunci unik,LULUS,
+T02: seri proyeksi sesuai tahun,LULUS,
+T03: 114 baris & IR lengkap,LULUS,
+"T03: Spearman IR hitung vs BPS >= 0,99",LULUS,rho = 0.9977
+T03: pasangan selisih IR > 10% terdaftar,LULUS,7 dari 114 pasangan
+T04: >= 117 baris & periode unik,LULUS,117 baris
+T05: 1368 baris & kunci unik,LULUS,"(1368, 30)"
+T05: lag 1-3 terisi,LULUS,
+"T06: 1368 baris, kolom kasus bulanan kosong",LULUS,
+T06: kolom cek tahunan terisi,LULUS,
+G1 jumlah sumber berbeda,LULUS,6 dari 7 sumber tersedia (wajib >= 2)
+G1 provenance R1 dan R6,PERINGATAN,instansi/tanggal unduh R1 dan R6 tidak tercatat -> sumber_tanpa_provenance
+G1 berkas mentah R7 (NOAA),TIDAK_TERUKUR,tidak ada di data/raw; T04 hanya tersedia sebagai berkas olahan
+G2 114 baris,LULUS,114 baris
+G2 kunci unik,LULUS,
+G2 38 wilayah per tahun,LULUS,"{2022: 38, 2023: 38, 2024: 38}"
+G2 kode wilayah = T01,LULUS,
+G2 tanpa NaN/inf,LULUS,
+G3 rekonsiliasi total DBD,LULUS,"{2022: 13340, 2023: 9401, 2024: 31907}"
+G3 persentase 0-100,LULUS,
+G3 rh_mean 0-100 & hari_hujan <= 366,LULUS,
+G3 tanggal YYYY-MM-DD,LULUS,
+G3 tidak ada fitur konstan,LULUS,[]
+G3 tidak ada baris duplikat,LULUS,
+G4 profil per sumber tersimpan,LULUS,"['R1', 'R2', 'R3', 'R4', 'R5', 'R6']"
+G4 setiap temuan punya tindakan di I4,LULUS,15 temuan; sumber tanpa baris tindakan: tidak ada
+G5 alasan tertulis penanganan outlier,LULUS,2 baris log outlier
+G5 tabel sensitivitas 5 skenario,LULUS,"['fitur', 'semua', 'tanpa imputasi', 'tanpa outlier multivariat', 'tanpa imputasi & outlier', 'hanya kabupaten', 'rentang']"
+G5 tanda korelasi kunci stabil,PERINGATAN,fitur dengan tanda berubah: 4
+G5 proporsi imputasi <= 10%,LULUS,6.1%
+G5 imputasi_nilai_identik,PERINGATAN,6 dari 7 baris imputasi bernilai sama
+G5 tpa_nol_2022_tak_terverifikasi,PERINGATAN,median persen_tpa_sanitary 2022 = 0; belum dipastikan nol atau tak terlapor
+G6 heatmap antar-fitur & fitur x target,LULUS,
+"G6 T11 lengkap (target, strata, q_fdr)",LULUS,"114 baris = 19 fitur x 2 target x 3 strata; strata ['Kabupaten', 'Kota', 'semua']"
+G6 strata Kabupaten/Kota dilaporkan,LULUS,"['Kabupaten', 'Kota', 'semua']"
+G6 VIF maksimum set akhir <= 5,LULUS,VIF maks = 4.52
+G6 fitur identitas (persen_kelola) tidak dipakai,LULUS,
+G6 iklim global tidak masuk korelasi,LULUS,
+G7 skema lipatan berkelompok,LULUS,
+G7 wilayah tidak ada di latih dan uji sekaligus,LULUS,satu kode_bps hanya punya satu label lipatan
+G7 pembanding dummy ada,LULUS,
+G7 model terbaik vs dummy,LULUS,SVM (RBF) 0.664 vs dummy 0.500
+"G7 stabilitas klaster ARI >= 0,8",LULUS,ARI minimum 0.888 (varian zy)
+G7 klaster tidak meniru tahun,LULUS,Cramer's V = 0.029
+G7 T13 114 baris,LULUS,114 baris
+G7 klaster membedakan IR,PERINGATAN,"Kruskal-Wallis p = 0.777 (hasil negatif sah, dilaporkan)"
+G8 notebook tunggal ada,LULUS,Tahap1-5_DBD_Jatim.ipynb
+G8 kerangka 5 bagian (§7 L0),LULUS,lengkap
+G8 setiap sel kode didahului markdown,LULUS,0 pelanggaran
+G8 notebook dieksekusi tanpa error,LULUS,error: tidak ada
+G8 sel_tanpa_penjelasan,LULUS,0 sel kode tanpa markdown sebelumnya
+G9 identitas_di_notebook,LULUS,tidak ada nama/NIM/kelas/kelompok di notebook
+G9 laporan PDF & slide,TIDAK_TERUKUR,belum ada berkas .pdf/.pptx; identitas_dokumen_kosong belum bisa diukur
+G10 arsip,GAGAL,tidak dibuat: identitas laporan belum terisi (nama arsip wajib NoKelompok_NIM...)
+G11 angka sumber D1 (T17),LULUS,"T17 38 baris; kategori {'prioritas_tinggi': 21, 'rendah': 12, 'pantau': 5}"
+"G11 angka sumber D2 (T16: bukti, rho, CI, q)",LULUS,
+G11 angka sumber D3 (label bukti per fitur),LULUS,
+"G11 angka sumber D4 (keterbatasan: T06 kosong, model)",LULUS,
+G11 rekomendasi di laporan dan slide,TIDAK_TERUKUR,"belum ada laporan/slide; tiap baris wajib memuat rekomendasi, bukti (angka + tabel), tingkat keyakinan, batas, sasaran. Dilarang memperkirakan dampak (rekomendasi_tanpa_bukti)"
+§5 target utama = IR,LULUS,"IR sebagai target utama, kasus sebagai replikasi"
+§5 kelas_ambang_global,LULUS,"{2022: 0.5, 2023: 0.5, 2024: 0.5}"
+§5 flag_sebagai_fitur,LULUS,
+§5 baris_dihapus_tanpa_log,LULUS,114 baris
+§5 korelasi_bulanan_tanpa_data_dbd,LULUS,T06 kosong -> tidak ada korelasi bulanan yang ditulis
+§5 ir_bps_vs_hitung_menyimpang,PERINGATAN,7 dari 114 pasangan > 10%
+§5 scaler_bocor,LULUS,klasifikasi memakai Pipeline(StandardScaler) di dalam lipatan; scaler global hanya untuk clustering
+L9 T15 clean_data_final 114 baris & kunci unik,LULUS,114 baris; duplikat 0
+L9 T15 tanpa nilai kosong,LULUS,0 kolom
+L9 T15 memuat kolom wajib,LULUS,lengkap
+L9 T16 ringkasan_hasil_akhir 22 baris & kunci unik,LULUS,22 baris; duplikat 0
+L9 T16 memuat kolom wajib,LULUS,lengkap
+L9 T16 alasan seleksi terisi,LULUS,
+L9 T16 punya baris _model dan _klaster,LULUS,
+L9 T17 prioritas_wilayah 38 baris & kunci unik,LULUS,38 baris; duplikat 0
+L9 T17 memuat kolom wajib,LULUS,lengkap
+L9 T17 kategori mengikuti aturan,LULUS,prioritas_tinggi <=> jumlah_tahun_ir_tinggi >= 2
+L9 ringkasan_tidak_konsisten,LULUS,T16 = T11
+L9 T15 identik dengan T07 pada kolom bersama,LULUS,
+L9 T09 mencakup seluruh kolom T01-T17,LULUS,310 baris kamus
+"L9 T09 tanpa duplikat (file, kolom)",LULUS,
+L9 rerun_tidak_identik,LULUS,T07 hash identik; T04 disalin sebagai masukan karena raw NOAA tidak ada
+L9 seed_tidak_tercatat,LULUS,seed = 42
+L9 manifest memuat T15-T17,LULUS,

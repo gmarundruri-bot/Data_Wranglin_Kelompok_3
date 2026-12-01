@@ -1,0 +1,18 @@
+fitur,keputusan,alasan,rho_dalam_tahun,bukti
+sanitasi_layak,dipertahankan,,-0.539,Kuat
+persen_penanganan,dipertahankan,,-0.346,Kuat
+persen_tpa_sanitary,dipertahankan,,-0.186,Tidak terbukti
+hari_hujan,dipertahankan,,0.159,Tidak terbukti
+suhu_mean,dipertahankan,,-0.154,Tidak terbukti
+persen_pengurangan,dipertahankan,,-0.151,Tidak terbukti
+bulan_hujan_lebat,dipertahankan,,-0.138,Tidak terbukti
+persen_tpa_open_dumping,dipertahankan,,0.093,Tidak terbukti
+persen_recycling_rate,dipertahankan,,-0.088,Tidak terbukti
+hujan_okt_des_tahun_lalu,dipertahankan,,-0.065,Tidak terbukti
+hujan_jan_apr,dipertahankan,,-0.057,Tidak terbukti
+rh_mean,dibuang,redundan dengan hari_hujan (|rho| = 0.85); hari_hujan lebih kuat terhadap DBD,0.056,Tidak terbukti
+hujan_total,dibuang,redundan dengan bulan_hujan_lebat (|rho| = 0.88); bulan_hujan_lebat lebih kuat terhadap DBD,-0.03,Tidak terbukti
+hujan_maks_harian,dipertahankan,,-0.027,Tidak terbukti
+hujan_okt_des,dibuang,redundan dengan bulan_hujan_lebat (|rho| = 0.81); bulan_hujan_lebat lebih kuat terhadap DBD,0.023,Tidak terbukti
+persen_kelola,dibuang,identitas = persen_pengurangan + persen_penanganan,-0.329,Kuat
+timbulan_harian_log,kontrol,disertakan sebagai penyesuaian ukuran wilayah,0.421,kontrol (ukuran wilayah)

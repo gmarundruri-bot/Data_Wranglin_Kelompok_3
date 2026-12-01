@@ -1,0 +1,33 @@
+pemeriksaan,sumber,status,detail
+R1: satuan seragam KASUS,R1,LULUS,['KASUS']
+R1: memuat 4 jenis penyakit,R1,LULUS,4
+R1: DBD lengkap 38 wilayah x 3 tahun,R1,LULUS,114 baris
+"R1: DBD tanpa duplikat (kode, tahun)",R1,LULUS,
+R1: DBD tanpa nilai kosong/negatif,R1,LULUS,0 kosong
+R1: nilai kosong hanya pada penyakit non-DBD,R1,LULUS,total kosong 1
+R2 2022: format berkas xls (2 baris judul + pemisah jenis),R2,TEMUAN,format berbeda antar tahun; perlu pembaca terpisah
+R2 2023: format berkas xlsx (1 baris judul),R2,TEMUAN,format berbeda antar tahun; perlu pembaca terpisah
+R2 2024: format berkas xlsx (1 baris judul),R2,TEMUAN,format berbeda antar tahun; perlu pembaca terpisah
+R3 2022: 38 baris wilayah,R3,LULUS,46 baris termasuk baris total/catatan
+R3 2022: nama wilayah baku,R3,TEMUAN,Kota Madinah (salah ketik Kota Madiun)
+R3 2022: populasi seluruhnya angka,R3,LULUS,[]
+R3 2023: 38 baris wilayah,R3,LULUS,49 baris termasuk baris total/catatan
+R3 2023: nama wilayah baku,R3,TEMUAN,Kota Madinah (salah ketik Kota Madiun)
+R3 2023: populasi seluruhnya angka,R3,LULUS,[]
+R3 2024: 38 baris wilayah,R3,LULUS,49 baris termasuk baris total/catatan
+R3 2024: nama wilayah baku,R3,TEMUAN,Kota Madinah (salah ketik Kota Madiun)
+R3 2024: populasi seluruhnya angka,R3,TEMUAN,['Tahun 2018']
+R4: memuat 38 wilayah per tahun,R4,TEMUAN,"wilayah per tahun: {2022: 35, 2023: 35, 2024: 38}"
+R4: persentase berada di 0-100,R4,TEMUAN,Kab. Gresik 2022
+R4: pengurangan sampah <= timbulan,R4,TEMUAN,Kab. Gresik 2022
+R4: tanpa nilai kosong,R4,TEMUAN,{'jml_bahan_baku': 7}
+R4: kolom periode konstan,R4,TEMUAN,"kolom periode tidak informatif, kandidat dibuang"
+R5: 38 wilayah tanpa kosong,R5,LULUS,
+R5: nilai 0-100,R5,LULUS,
+R5: format wide (tahun sebagai kolom),R5,TEMUAN,"kolom: ['sanitasi_layak_2022', 'sanitasi_layak_2023', 'sanitasi_layak_2024']"
+R6: 38 wilayah x 39 bulan tanpa duplikat,R6,LULUS,1482 baris
+R6: hari_hujan <= jumlah hari dalam bulan,R6,LULUS,
+R6: hujan_maks_harian <= hujan bulanan,R6,LULUS,
+R6: tanpa kosong/negatif,R6,LULUS,
+Lintas sumber: penulisan nama wilayah seragam,Semua,TEMUAN,"{'R1': 'KABUPATEN PACITAN', 'R4': 'Kab. Pacitan', 'R6': 'KAB_PACITAN', 'R5': 'Kab. Pacitan', 'R3': 'Pacitan'}"
+R7: berkas mentah NOAA tersedia,R7,TEMUAN,tidak ada di data/raw; hanya berkas olahan 04 yang tersedia -> provenance TIDAK_TERUKUR
